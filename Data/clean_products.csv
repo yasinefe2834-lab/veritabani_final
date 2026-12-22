@@ -1,0 +1,227 @@
+﻿SKU,UrunAdi,KategoriAdi,Marka,BirimFiyat,MaliyetFiyat,KritikStokSeviyesi,VeriKaynagi,DisKaynakId
+DJ-BEA-ESS-ESS-001,Essence Mascara Lash Princess,Kozmetik ve Bakım,Essence,344.66,224.03,35,DummyJSON,1
+DJ-BEA-GLA-EYE-002,Eyeshadow Palette with Mirror,Kozmetik ve Bakım,Glamour Beauty,689.65,455.17,30,DummyJSON,2
+DJ-BEA-VEL-POW-003,Powder Canister,Kozmetik ve Bakım,Velvet Touch,517.15,346.49,33,DummyJSON,3
+DJ-BEA-CHI-LIP-004,Red Lipstick,Kozmetik ve Bakım,Chic Cosmetics,448.16,304.75,35,DummyJSON,4
+DJ-BEA-NAI-NAI-005,Red Nail Polish,Kozmetik ve Bakım,Nail Couture,310.16,214.01,33,DummyJSON,5
+DJ-FRA-CAL-CAL-006,Calvin Klein CK One,Parfüm ve Koku,Calvin Klein,1724.65,1207.25,14,DummyJSON,6
+DJ-FRA-CHA-CHA-007,Chanel Coco Noir Eau De,Parfüm ve Koku,Chanel,4484.66,3184.11,8,DummyJSON,7
+DJ-FRA-DIO-DIO-008,Dior J'adore,Parfüm ve Koku,Dior,3104.65,2235.35,15,DummyJSON,8
+DJ-FRA-DOL-DOL-009,Dolce Shine Eau de,Parfüm ve Koku,Dolce & Gabbana,2414.65,1762.69,8,DummyJSON,9
+DJ-FRA-GUC-GUC-010,Gucci Bloom Eau de,Parfüm ve Koku,Gucci,2759.65,2042.14,8,DummyJSON,10
+DJ-FUR-ANN-ANN-011,Annibale Colombo Bed,Mobilya ve Dekorasyon,Annibale Colombo,65549.65,49162.24,8,DummyJSON,11
+DJ-FUR-ANN-ANN-012,Annibale Colombo Sofa,Mobilya ve Dekorasyon,Annibale Colombo,86249.65,55199.78,8,DummyJSON,12
+DJ-FUR-FUR-BED-013,Bedside Table African Cherry,Mobilya ve Dekorasyon,Furniture Co.,10349.66,6727.28,8,DummyJSON,13
+DJ-FUR-KNO-KNO-014,Knoll Saarinen Executive Conference Chair,Mobilya ve Dekorasyon,Knoll,17249.65,11384.77,8,DummyJSON,14
+DJ-FUR-BAT-WOO-015,Wooden Bathroom Sink With Mirror,Mobilya ve Dekorasyon,Bath Trends,27599.65,18491.77,8,DummyJSON,15
+DJ-GRO-BRD-APP-016,Apple,Gıda ve Market,Genel Marka,68.66,46.69,11,DummyJSON,16
+DJ-GRO-BRD-BEE-017,Beef Steak,Gıda ve Market,Genel Marka,448.16,309.23,35,DummyJSON,17
+DJ-GRO-BRD-FOO-018,Cat Food,Gıda ve Market,Genel Marka,310.16,217.11,27,DummyJSON,18
+DJ-GRO-BRD-CHI-019,Chicken Meat,Gıda ve Market,Genel Marka,344.66,244.71,33,DummyJSON,19
+DJ-GRO-BRD-COO-020,Cooking Oil,Gıda ve Market,Genel Marka,172.16,123.96,35,DummyJSON,20
+DJ-GRO-BRD-CUC-021,Cucumber,Gıda ve Market,Genel Marka,51.41,37.53,8,DummyJSON,21
+DJ-GRO-BRD-FOO-022,Dog Food,Gıda ve Market,Genel Marka,379.16,280.58,35,DummyJSON,22
+DJ-GRO-BRD-EGG-023,Eggs,Gıda ve Market,Genel Marka,103.16,77.37,35,DummyJSON,23
+DJ-GRO-BRD-FIS-024,Fish Steak,Gıda ve Market,Genel Marka,517.15,330.98,35,DummyJSON,24
+DJ-GRO-BRD-GRE-025,Green Bell Pepper,Gıda ve Market,Genel Marka,44.51,28.93,18,DummyJSON,25
+DJ-GRO-BRD-GRE-026,Green Chili Pepper,Gıda ve Market,Genel Marka,34.16,22.55,35,DummyJSON,26
+DJ-GRO-BRD-HON-027,Honey Jar,Gıda ve Market,Genel Marka,241.16,161.58,35,DummyJSON,27
+DJ-GRO-BRD-CRE-028,Ice Cream,Gıda ve Market,Genel Marka,189.41,128.8,35,DummyJSON,28
+DJ-GRO-BRD-JUI-029,Juice,Gıda ve Market,Genel Marka,137.66,94.99,35,DummyJSON,29
+DJ-GRO-BRD-KIW-030,Kiwi,Gıda ve Market,Genel Marka,85.91,60.14,35,DummyJSON,30
+DJ-GRO-BRD-LEM-031,Lemon,Gıda ve Market,Genel Marka,27.26,19.35,35,DummyJSON,31
+DJ-GRO-BRD-MIL-032,Milk,Gıda ve Market,Genel Marka,120.41,86.7,8,DummyJSON,32
+DJ-GRO-BRD-MUL-033,Mulberry,Gıda ve Market,Genel Marka,172.16,125.68,35,DummyJSON,33
+DJ-GRO-BRD-NES-034,Nescafe Coffee,Gıda ve Market,Genel Marka,275.66,203.99,12,DummyJSON,34
+DJ-GRO-BRD-POT-035,Potatoes,Gıda ve Market,Genel Marka,79,59.25,14,DummyJSON,35
+DJ-GRO-BRD-PRO-036,Protein Powder,Gıda ve Market,Genel Marka,689.65,441.38,9,DummyJSON,36
+DJ-GRO-BRD-ONI-037,Red Onions,Gıda ve Market,Genel Marka,68.66,44.63,12,DummyJSON,37
+DJ-GRO-BRD-RIC-038,Rice,Gıda ve Market,Genel Marka,206.66,136.4,30,DummyJSON,38
+DJ-GRO-BRD-SOF-039,Soft Drinks,Gıda ve Market,Genel Marka,68.66,46,15,DummyJSON,39
+DJ-GRO-BRD-STR-040,Strawberry,Gıda ve Market,Genel Marka,137.66,93.61,18,DummyJSON,40
+DJ-GRO-BRD-TIS-041,Tissue Paper Box,Gıda ve Market,Genel Marka,85.91,59.28,35,DummyJSON,41
+DJ-GRO-BRD-WAT-042,Water,Gıda ve Market,Genel Marka,34.16,23.91,35,DummyJSON,42
+DJ-HOM-BRD-DEC-043,Decoration Swing,Ev Dekorasyonu,Genel Marka,2069.66,1469.46,12,DummyJSON,43
+DJ-HOM-BRD-FAM-044,Family Tree Photo Frame,Ev Dekorasyonu,Genel Marka,1034.65,744.95,23,DummyJSON,44
+DJ-HOM-BRD-HOU-045,House Showpiece Plant,Ev Dekorasyonu,Genel Marka,1379.65,1007.14,8,DummyJSON,45
+DJ-HOM-BRD-PLA-046,Plant Pot,Ev Dekorasyonu,Genel Marka,517.15,382.69,35,DummyJSON,46
+DJ-HOM-BRD-TAB-047,Table Lamp,Ev Dekorasyonu,Genel Marka,1724.65,1293.49,8,DummyJSON,47
+DJ-KIT-BRD-BAM-048,Bamboo Spatula,Mutfak Gereçleri,Genel Marka,275.66,176.42,35,DummyJSON,48
+DJ-KIT-BRD-BLA-049,Black Aluminium Cup,Mutfak Gereçleri,Genel Marka,206.66,134.33,35,DummyJSON,49
+DJ-KIT-BRD-BLA-050,Black Whisk,Mutfak Gereçleri,Genel Marka,344.66,227.48,35,DummyJSON,50
+DJ-KIT-BRD-BOX-051,Boxed Blender,Mutfak Gereçleri,Genel Marka,1379.65,924.37,8,DummyJSON,51
+DJ-KIT-BRD-CAR-052,Carbon Steel Wok,Mutfak Gereçleri,Genel Marka,1034.65,703.56,14,DummyJSON,52
+DJ-KIT-BRD-CHO-053,Chopping Board,Mutfak Gereçleri,Genel Marka,448.16,309.23,8,DummyJSON,53
+DJ-KIT-BRD-CIT-054,Citrus Squeezer Yellow,Mutfak Gereçleri,Genel Marka,310.16,217.11,35,DummyJSON,54
+DJ-KIT-BRD-SLI-055,Egg Slicer,Mutfak Gereçleri,Genel Marka,241.16,171.22,35,DummyJSON,55
+DJ-KIT-BRD-ELE-056,Electric Stove,Mutfak Gereçleri,Genel Marka,1724.65,1241.75,12,DummyJSON,56
+DJ-KIT-BRD-FIN-057,Fine Mesh Strainer,Mutfak Gereçleri,Genel Marka,344.66,251.6,35,DummyJSON,57
+DJ-KIT-BRD-FOR-058,Fork,Mutfak Gereçleri,Genel Marka,137.66,101.87,35,DummyJSON,58
+DJ-KIT-BRD-GLA-059,Glass,Mutfak Gereçleri,Genel Marka,172.16,129.12,26,DummyJSON,59
+DJ-KIT-BRD-GRA-060,Grater Black,Mutfak Gereçleri,Genel Marka,379.16,242.66,8,DummyJSON,60
+DJ-KIT-BRD-HAN-061,Hand Blender,Mutfak Gereçleri,Genel Marka,1207.15,784.65,17,DummyJSON,61
+DJ-KIT-BRD-CUB-062,Ice Cube Tray,Mutfak Gereçleri,Genel Marka,206.66,136.4,24,DummyJSON,62
+DJ-KIT-BRD-KIT-063,Kitchen Sieve,Mutfak Gereçleri,Genel Marka,275.66,184.69,8,DummyJSON,63
+DJ-KIT-BRD-KNI-064,Knife,Mutfak Gereçleri,Genel Marka,517.15,351.66,35,DummyJSON,64
+DJ-KIT-BRD-LUN-065,Lunch Box,Mutfak Gereçleri,Genel Marka,448.16,309.23,35,DummyJSON,65
+DJ-KIT-BRD-MIC-066,Microwave Oven,Mutfak Gereçleri,Genel Marka,3104.65,2173.26,8,DummyJSON,66
+DJ-KIT-BRD-TRE-067,Mug Tree Stand,Mutfak Gereçleri,Genel Marka,551.65,391.67,35,DummyJSON,67
+DJ-KIT-BRD-PRD-068,Pan,Mutfak Gereçleri,Genel Marka,862.15,620.75,26,DummyJSON,68
+DJ-KIT-BRD-PLA-069,Plate,Mutfak Gereçleri,Genel Marka,137.66,100.49,9,DummyJSON,69
+DJ-KIT-BRD-TON-070,Red Tongs,Mutfak Gereçleri,Genel Marka,241.16,178.46,35,DummyJSON,70
+DJ-KIT-BRD-SIL-071,Silver Pot With Glass Cap,Mutfak Gereçleri,Genel Marka,1379.65,1034.74,15,DummyJSON,71
+DJ-KIT-BRD-SLO-072,Slotted Turner,Mutfak Gereçleri,Genel Marka,310.16,198.5,35,DummyJSON,72
+DJ-KIT-BRD-SPI-073,Spice Rack,Mutfak Gereçleri,Genel Marka,689.65,448.27,27,DummyJSON,73
+DJ-KIT-BRD-SPO-074,Spoon,Mutfak Gereçleri,Genel Marka,172.16,113.63,23,DummyJSON,74
+DJ-KIT-BRD-TRA-075,Tray,Mutfak Gereçleri,Genel Marka,586.15,392.72,35,DummyJSON,75
+DJ-KIT-BRD-WOO-076,Wooden Rolling Pin,Mutfak Gereçleri,Genel Marka,413.66,281.29,17,DummyJSON,76
+DJ-KIT-BRD-YEL-077,Yellow Peeler,Mutfak Gereçleri,Genel Marka,206.66,142.6,9,DummyJSON,77
+DJ-LAP-APP-APP-078,Apple MacBook Pro 14 Inch Space Grey,Dizüstü Bilgisayarlar,Apple,68999.65,48299.75,8,DummyJSON,78
+DJ-LAP-ASU-ASU-079,Asus Zenbook Pro Dual Screen Laptop,Dizüstü Bilgisayarlar,Asus,62099.65,44090.75,8,DummyJSON,79
+DJ-LAP-HUA-HUA-080,Huawei Matebook X Pro,Dizüstü Bilgisayarlar,Huawei,48299.65,34775.75,8,DummyJSON,80
+DJ-LAP-LEN-LEN-081,Lenovo Yoga 920,Dizüstü Bilgisayarlar,Lenovo,37949.65,27703.24,8,DummyJSON,81
+DJ-LAP-DEL-DEL-082,New DELL XPS 13 9300 Laptop,Dizüstü Bilgisayarlar,Dell,51749.65,38294.74,8,DummyJSON,82
+DJ-MEN-FAS-BLU-083,Blue & Black Check Shirt,Erkek Giyim,Fashion Trends,1034.65,775.99,27,DummyJSON,83
+DJ-MEN-GIG-GIG-084,Gigabyte Aorus Men Tshirt,Erkek Giyim,Gigabyte,862.15,551.78,24,DummyJSON,84
+DJ-MEN-CLA-PLA-085,Man Plaid Shirt,Erkek Giyim,Classic Wear,1207.15,784.65,20,DummyJSON,85
+DJ-MEN-CAS-SHO-086,Man Short Sleeve Shirt,Erkek Giyim,Casual Comfort,689.65,455.17,8,DummyJSON,86
+DJ-MEN-URB-CHE-087,Men Check Shirt,Erkek Giyim,Urban Chic,965.65,646.99,18,DummyJSON,87
+DJ-MEN-NIK-NIK-088,Nike Air Jordan 1 Red And Black,Erkek Ayakkabı,Nike,5174.66,3518.77,8,DummyJSON,88
+DJ-MEN-NIK-NIK-089,Nike Baseball Cleats,Erkek Ayakkabı,Nike,2759.65,1904.16,8,DummyJSON,89
+DJ-MEN-PUM-PUM-090,Puma Future Rider Trainers,Erkek Ayakkabı,Puma,3104.65,2173.26,15,DummyJSON,90
+DJ-MEN-OFF-SPO-091,Sports Sneakers Off White & Red,Erkek Ayakkabı,Off White,4139.65,2939.15,8,DummyJSON,91
+DJ-MEN-OFF-SPO-092,Sports Sneakers Off White Red,Erkek Ayakkabı,Off White,3794.65,2732.15,8,DummyJSON,92
+DJ-MEN-FAS-BRO-093,Brown Leather Belt Watch,Erkek Saat ve Aksesuar,Fashion Timepieces,3104.65,2266.39,11,DummyJSON,93
+DJ-MEN-LON-LON-094,Longines Master Collection,Erkek Saat ve Aksesuar,Longines,51749.65,38294.74,8,DummyJSON,94
+DJ-MEN-ROL-ROL-095,Rolex Cellini Date Black Dial,Erkek Saat ve Aksesuar,Rolex,310499.65,232874.74,8,DummyJSON,95
+DJ-MEN-ROL-ROL-096,Rolex Cellini Moonphase,Erkek Saat ve Aksesuar,Rolex,448499.65,287039.78,8,DummyJSON,96
+DJ-MEN-ROL-ROL-097,Rolex Datejust,Erkek Saat ve Aksesuar,Rolex,379499.65,246674.77,8,DummyJSON,97
+DJ-MEN-ROL-ROL-098,Rolex Submariner Watch,Erkek Saat ve Aksesuar,Rolex,482999.65,318779.77,8,DummyJSON,98
+DJ-MOB-AMA-AMA-099,Amazon Echo Plus,Mobil Aksesuarlar,Amazon,3449.65,2311.27,14,DummyJSON,99
+DJ-MOB-APP-APP-100,Apple Airpods,Mobil Aksesuarlar,Apple,4484.66,3049.57,8,DummyJSON,100
+DJ-MOB-APP-APP-101,Apple AirPods Max Silver,Mobil Aksesuarlar,Apple,18974.65,13092.51,8,DummyJSON,101
+DJ-MOB-APP-APP-102,Apple Airpower Wireless Charger,Mobil Aksesuarlar,Apple,2759.65,1931.75,11,DummyJSON,102
+DJ-MOB-APP-APP-103,Apple HomePod Mini Cosmic Grey,Mobil Aksesuarlar,Apple,3449.65,2449.25,12,DummyJSON,103
+DJ-MOB-APP-APP-104,Apple iPhone Charger,Mobil Aksesuarlar,Apple,689.65,496.55,21,DummyJSON,104
+DJ-MOB-APP-APP-105,Apple MagSafe Battery Pack,Mobil Aksesuarlar,Apple,3449.65,2518.24,8,DummyJSON,105
+DJ-MOB-APP-APP-106,Apple Watch Series 4 Gold,Mobil Aksesuarlar,Apple,12074.66,8935.25,8,DummyJSON,106
+DJ-MOB-BEA-BEA-107,Beats Flex Wireless Earphones,Mobil Aksesuarlar,Beats,1724.65,1293.49,26,DummyJSON,107
+DJ-MOB-APP-IPH-108,iPhone 12 Silicone Case with MagSafe Plum,Mobil Aksesuarlar,Apple,1034.65,662.18,8,DummyJSON,108
+DJ-MOB-TEC-MON-109,Monopod,Mobil Aksesuarlar,TechGear,689.65,448.27,35,DummyJSON,109
+DJ-MOB-GAD-SEL-110,Selfie Lamp with iPhone,Mobil Aksesuarlar,GadgetMaster,517.15,341.32,33,DummyJSON,110
+DJ-MOB-SNA-SEL-111,Selfie Stick Monopod,Mobil Aksesuarlar,SnapTech,448.16,300.27,12,DummyJSON,111
+DJ-MOB-PRO-STU-112,TV Studio Camera Pedestal,Mobil Aksesuarlar,ProVision,17249.65,11729.76,8,DummyJSON,112
+DJ-MOT-GEN-GEN-113,Generic Motorcycle,Motosiklet Ekipmanları,Generic Motors,137999.65,95219.76,8,DummyJSON,113
+DJ-MOT-KAW-KAW-114,Kawasaki Z800,Motosiklet Ekipmanları,Kawasaki,310499.65,217349.76,8,DummyJSON,114
+DJ-MOT-MOT-MOT-115,MotoGP CI.H1,Motosiklet Ekipmanları,MotoGP,517499.65,367424.75,8,DummyJSON,115
+DJ-MOT-SCO-SCO-116,Scooter Motorcycle,Motosiklet Ekipmanları,ScootMaster,103499.65,74519.75,8,DummyJSON,116
+DJ-MOT-SPE-SPO-117,Sportbike Motorcycle,Motosiklet Ekipmanları,SpeedMaster,258749.65,188887.24,8,DummyJSON,117
+DJ-SKI-ATT-ATT-118,Attitude Super Leaves Hand Soap,Cilt Bakımı,Attitude,310.16,229.52,35,DummyJSON,118
+DJ-SKI-OLA-OLA-119,Olay Ultra Moisture Shea Butter Body Wash,Cilt Bakımı,Olay,448.16,336.12,35,DummyJSON,119
+DJ-SKI-VAS-VAS-120,Vaseline Men Body and Face Lotion,Cilt Bakımı,Vaseline,344.66,220.58,14,DummyJSON,120
+DJ-SMA-APP-IPH-121,iPhone 5s,Akıllı Telefonlar,Apple,6899.66,4484.78,8,DummyJSON,121
+DJ-SMA-APP-IPH-122,iPhone 6,Akıllı Telefonlar,Apple,10349.66,6830.78,8,DummyJSON,122
+DJ-SMA-APP-IPH-123,iPhone 13 Pro,Akıllı Telefonlar,Apple,37949.65,25426.27,8,DummyJSON,123
+DJ-SMA-APP-IPH-124,iPhone X,Akıllı Telefonlar,Apple,31049.65,21113.76,8,DummyJSON,124
+DJ-SMA-OPP-OPP-125,Oppo A57,Akıllı Telefonlar,Oppo,8624.66,5951.02,8,DummyJSON,125
+DJ-SMA-OPP-OPP-126,Oppo F19 Pro Plus,Akıllı Telefonlar,Oppo,13799.66,9659.76,8,DummyJSON,126
+DJ-SMA-OPP-OPP-127,Oppo K1,Akıllı Telefonlar,Oppo,10349.66,7348.26,8,DummyJSON,127
+DJ-SMA-REA-REA-128,Realme C35,Akıllı Telefonlar,Realme,5174.66,3725.76,8,DummyJSON,128
+DJ-SMA-REA-REA-129,Realme X,Akıllı Telefonlar,Realme,10349.66,7555.25,8,DummyJSON,129
+DJ-SMA-REA-REA-130,Realme XT,Akıllı Telefonlar,Realme,12074.66,8935.25,8,DummyJSON,130
+DJ-SMA-SAM-SAM-131,Samsung Galaxy S7,Akıllı Telefonlar,Samsung,10349.66,7762.24,8,DummyJSON,131
+DJ-SMA-SAM-SAM-132,Samsung Galaxy S8,Akıllı Telefonlar,Samsung,17249.65,11039.78,8,DummyJSON,132
+DJ-SMA-SAM-SAM-133,Samsung Galaxy S10,Akıllı Telefonlar,Samsung,24149.65,15697.27,8,DummyJSON,133
+DJ-SMA-VIV-VIV-134,Vivo S1,Akıllı Telefonlar,Vivo,8624.66,5692.28,8,DummyJSON,134
+DJ-SMA-VIV-VIV-135,Vivo V9,Akıllı Telefonlar,Vivo,10349.66,6934.27,8,DummyJSON,135
+DJ-SMA-VIV-VIV-136,Vivo X21,Akıllı Telefonlar,Vivo,17249.65,11729.76,8,DummyJSON,136
+DJ-SPO-BRD-AME-137,American Football,Spor ve Outdoor,Genel Marka,689.65,475.86,8,DummyJSON,137
+DJ-SPO-BRD-BAS-138,Baseball Ball,Spor ve Outdoor,Genel Marka,310.16,217.11,17,DummyJSON,138
+DJ-SPO-BRD-BAS-139,Baseball Glove,Spor ve Outdoor,Genel Marka,862.15,612.13,12,DummyJSON,139
+DJ-SPO-BRD-BAS-140,Basketball,Spor ve Outdoor,Genel Marka,517.15,372.35,17,DummyJSON,140
+DJ-SPO-BRD-BAS-141,Basketball Rim,Spor ve Outdoor,Genel Marka,1379.65,1007.14,14,DummyJSON,141
+DJ-SPO-BRD-CRI-142,Cricket Ball,Spor ve Outdoor,Genel Marka,448.16,331.64,17,DummyJSON,142
+DJ-SPO-BRD-CRI-143,Cricket Bat,Spor ve Outdoor,Genel Marka,1034.65,775.99,24,DummyJSON,143
+DJ-SPO-BRD-CRI-144,Cricket Helmet,Spor ve Outdoor,Genel Marka,1552.15,993.38,8,DummyJSON,144
+DJ-SPO-BRD-CRI-145,Cricket Wicket,Spor ve Outdoor,Genel Marka,1034.65,672.52,30,DummyJSON,145
+DJ-SPO-BRD-FEA-146,Feather Shuttlecock,Spor ve Outdoor,Genel Marka,206.66,136.4,35,DummyJSON,146
+DJ-SPO-BRD-FOO-147,Football,Spor ve Outdoor,Genel Marka,620.65,415.84,35,DummyJSON,147
+DJ-SPO-BRD-GOL-148,Golf Ball,Spor ve Outdoor,Genel Marka,344.66,234.37,35,DummyJSON,148
+DJ-SPO-BRD-IRO-149,Iron Golf,Spor ve Outdoor,Genel Marka,1724.65,1190.01,12,DummyJSON,149
+DJ-SPO-BRD-MET-150,Metal Baseball Bat,Spor ve Outdoor,Genel Marka,1034.65,724.25,14,DummyJSON,150
+DJ-SPO-BRD-TEN-151,Tennis Ball,Spor ve Outdoor,Genel Marka,241.16,171.22,9,DummyJSON,151
+DJ-SPO-BRD-TEN-152,Tennis Racket,Spor ve Outdoor,Genel Marka,1724.65,1241.75,8,DummyJSON,152
+DJ-SPO-BRD-VOL-153,Volleyball,Spor ve Outdoor,Genel Marka,413.66,301.97,35,DummyJSON,153
+DJ-SUN-FAS-BLA-154,Black Sun Glasses,Güneş Gözlüğü,Fashion Shades,1034.65,765.64,26,DummyJSON,154
+DJ-SUN-FAS-CLA-155,Classic Sun Glasses,Güneş Gözlüğü,Fashion Shades,862.15,646.61,27,DummyJSON,155
+DJ-SUN-FAS-GRE-156,Green and Black Glasses,Güneş Gözlüğü,Fashion Shades,1207.15,772.58,23,DummyJSON,156
+DJ-SUN-FAS-PAR-157,Party Glasses,Güneş Gözlüğü,Fashion Fun,689.65,448.27,35,DummyJSON,157
+DJ-SUN-FAS-SUN-158,Sunglasses,Güneş Gözlüğü,Fashion Shades,793.15,523.48,12,DummyJSON,158
+DJ-TAB-APP-IPA-159,iPad Mini 2021 Starlight,Tabletler,Apple,17249.65,11557.27,8,DummyJSON,159
+DJ-TAB-SAM-SAM-160,Samsung Galaxy Tab S8 Plus Grey,Tabletler,Samsung,20699.65,14075.76,8,DummyJSON,160
+DJ-TAB-SAM-SAM-161,Samsung Galaxy Tab White,Tabletler,Samsung,12074.66,8331.52,8,DummyJSON,161
+DJ-TOP-BRD-BLU-162,Blue Frock,Üst Giyim,Genel Marka,1034.65,724.25,8,DummyJSON,162
+DJ-TOP-BRD-GIR-163,Girl Summer Dress,Üst Giyim,Genel Marka,689.65,489.65,35,DummyJSON,163
+DJ-TOP-BRD-GRA-164,Gray Dress,Üst Giyim,Genel Marka,1207.15,869.15,20,DummyJSON,164
+DJ-TOP-BRD-SHO-165,Short Frock,Üst Giyim,Genel Marka,862.15,629.37,8,DummyJSON,165
+DJ-TOP-BRD-TAR-166,Tartan Dress,Üst Giyim,Genel Marka,1379.65,1020.94,8,DummyJSON,166
+DJ-VEH-CHR-TOU-167,300 Touring,Otomotiv ve Aksesuar,Chrysler,1000499.66,750374.74,8,DummyJSON,167
+DJ-VEH-DOD-CHA-168,Charger SXT RWD,Otomotiv ve Aksesuar,Dodge,1138499.66,728639.78,8,DummyJSON,168
+DJ-VEH-DOD-DOD-169,Dodge Hornet GT Plus,Otomotiv ve Aksesuar,Dodge,862499.66,560624.78,8,DummyJSON,169
+DJ-VEH-DOD-DUR-170,Durango SXT RWD,Otomotiv ve Aksesuar,Dodge,1276499.66,842489.78,8,DummyJSON,170
+DJ-VEH-CHR-PAC-171,Pacifica Touring,Otomotiv ve Aksesuar,Chrysler,1103999.66,739679.77,8,DummyJSON,171
+DJ-WOM-FAS-BLU-172,Blue Women's Handbag,Kadın Çanta,Fashionista,1724.65,1172.76,8,DummyJSON,172
+DJ-WOM-HES-HES-173,Heshe Women's Leather Bag,Kadın Çanta,Heshe,4484.66,3094.42,8,DummyJSON,173
+DJ-WOM-PRA-PRA-174,Prada Women Bag,Kadın Çanta,Prada,20699.65,14489.75,8,DummyJSON,174
+DJ-WOM-URB-WHI-175,White Faux Leather Backpack,Kadın Çanta,Urban Chic,1379.65,979.55,11,DummyJSON,175
+DJ-WOM-ELE-WOM-176,Women Handbag Black,Kadın Çanta,Elegance Collection,2069.66,1490.16,14,DummyJSON,176
+DJ-WOM-BRD-BLA-177,Black Women's Gown,Kadın Giyim,Genel Marka,4484.66,3273.8,8,DummyJSON,177
+DJ-WOM-BRD-COR-178,Corset Leather With Skirt,Kadın Giyim,Genel Marka,3104.65,2297.44,8,DummyJSON,178
+DJ-WOM-BRD-COR-179,Corset With Black Skirt,Kadın Giyim,Genel Marka,2759.65,2069.74,8,DummyJSON,179
+DJ-WOM-BRD-DRE-180,Dress Pea,Kadın Giyim,Genel Marka,1724.65,1103.78,9,DummyJSON,180
+DJ-WOM-BRD-MAR-181,Marni Red & Black Suit,Kadın Giyim,Genel Marka,6209.66,4036.28,8,DummyJSON,181
+DJ-WOM-BRD-GRE-182,Green Crystal Earring,Takı ve Mücevher,Genel Marka,1034.65,682.87,23,DummyJSON,182
+DJ-WOM-BRD-GRE-183,Green Oval Earring,Takı ve Mücevher,Genel Marka,862.15,577.64,29,DummyJSON,183
+DJ-WOM-BRD-TRO-184,Tropical Earring,Takı ve Mücevher,Genel Marka,689.65,468.96,35,DummyJSON,184
+DJ-WOM-COM-BLA-185,Black & Brown Slipper,Kadın Ayakkabı,Comfort Trends,689.65,475.86,35,DummyJSON,185
+DJ-WOM-CAL-CAL-186,Calvin Klein Heel Shoes,Kadın Ayakkabı,Calvin Klein,2759.65,1931.75,9,DummyJSON,186
+DJ-WOM-FAS-GOL-187,Golden Shoes Woman,Kadın Ayakkabı,Fashion Diva,1724.65,1224.5,11,DummyJSON,187
+DJ-WOM-PAM-PAM-188,Pampi Shoes,Kadın Ayakkabı,Pampi,1034.65,744.95,18,DummyJSON,188
+DJ-WOM-FAS-SHO-189,Red Shoes,Kadın Ayakkabı,Fashion Express,1207.15,881.22,12,DummyJSON,189
+DJ-WOM-IWC-ING-190,IWC Ingenieur Automatic Steel,Kadın Saat,IWC,172499.65,127649.74,8,DummyJSON,190
+DJ-WOM-ROL-ROL-191,Rolex Cellini Moonphase,Kadın Saat,Rolex,551999.66,413999.74,8,DummyJSON,191
+DJ-WOM-ROL-ROL-192,Rolex Datejust Women,Kadın Saat,Rolex,379499.65,242879.78,8,DummyJSON,192
+DJ-WOM-FAS-WAT-193,Watch Gold for Women,Kadın Saat,Fashion Gold,27599.65,17939.77,8,DummyJSON,193
+DJ-WOM-FAS-WOM-194,Women's Wrist Watch,Kadın Saat,Fashion Co.,4484.66,2959.88,8,DummyJSON,194
+FS-PRD-0001,"Fjallraven - Foldsack No. 1 Backpack, Fits 15 Laptops",Erkek Giyim,GlobalStore,3793.28,2465.63,12,FakeStore,1
+FS-PRD-0002,Mens Casual Premium Slim Fit T-Shirts,Erkek Giyim,GlobalStore,769.35,507.77,12,FakeStore,2
+FS-PRD-0003,Mens Cotton Jacket,Erkek Giyim,GlobalStore,1931.65,1294.21,12,FakeStore,3
+FS-PRD-0004,Mens Casual Slim Fit,Erkek Giyim,GlobalStore,551.65,375.12,12,FakeStore,4
+FS-PRD-0005,John Hardy Women's Legends Naga Gold & Silver Dragon Station Chain Bracelet,Takı ve Mücevher,GlobalStore,23977.5,16544.48,12,FakeStore,5
+FS-PRD-0006,Solid Gold Petite Micropave,Takı ve Mücevher,GlobalStore,5796,4057.2,12,FakeStore,6
+FS-PRD-0007,White Gold Plated Princess,Takı ve Mücevher,GlobalStore,344.66,244.71,12,FakeStore,7
+FS-PRD-0008,Pierced Owl Rose Gold Plated Stainless Steel Double,Takı ve Mücevher,GlobalStore,379.16,273,12,FakeStore,8
+FS-PRD-0009,WD 2TB Elements Portable External Hard Drive - USB 3.0,Elektronik,GlobalStore,2208,1611.84,12,FakeStore,9
+FS-PRD-0010,SanDisk SSD PLUS 1TB Internal SSD - SATA III 6 Gb/s,Elektronik,GlobalStore,3760.5,2782.77,12,FakeStore,10
+FS-PRD-0011,Silicon Power 256GB SSD 3D NAND A55 SLC Cache Performance Boost SATA III 2.5,Elektronik,GlobalStore,3760.5,2820.38,12,FakeStore,11
+FS-PRD-0012,WD 4TB Gaming Drive Works with Playstation 4 Portable External Hard Drive,Elektronik,GlobalStore,3933,2517.12,12,FakeStore,12
+FS-PRD-0013,Acer SB220Q bi 21.5 inches Full HD (1920 x 1080) IPS Ultra-Thin,Elektronik,GlobalStore,20665.5,13432.58,12,FakeStore,13
+FS-PRD-0014,Samsung 49-Inch CHG90 144Hz Curved Gaming Monitor (LC49HG90DMNXZA) – Super Ultrawide Screen QLED,Elektronik,GlobalStore,34499.65,22769.77,12,FakeStore,14
+FS-PRD-0015,BIYLACLESEN Women's 3-in-1 Snowboard Jacket Winter Coats,Kadın Giyim,GlobalStore,1966.15,1317.32,12,FakeStore,15
+FS-PRD-0016,Lock and Love Women's Removable Hooded Faux Leather Moto Biker Jacket,Kadın Giyim,GlobalStore,1033.27,702.62,12,FakeStore,16
+FS-PRD-0017,Rain Jacket Women Windbreaker Striped Climbing Raincoats,Kadın Giyim,GlobalStore,1379.65,951.96,12,FakeStore,17
+FS-PRD-0018,MBJ Women's Solid Short Sleeve Boat Neck V,Kadın Giyim,GlobalStore,339.82,237.87,12,FakeStore,18
+FS-PRD-0019,Opna Women's Short Sleeve Moisture,Kadın Giyim,GlobalStore,274.28,194.74,12,FakeStore,19
+FS-PRD-0020,DANVOUY Womens T Shirt Casual Cotton Short,Kadın Giyim,GlobalStore,448.16,322.68,12,FakeStore,20
+MAN-ERP-001,Endüstriyel Barkod Okuyucu Pro X2,Elektronik,StokZeka Hardware,4850,3100,15,Manuel,
+MAN-ERP-002,Termal Kargo Etiket Yazıcısı 300DPI,Elektronik,ZebraTech,6900,4600,12,Manuel,
+MAN-ERP-003,RFID Depo Palet Takip Okuyucu,Elektronik,StokZeka Hardware,14500,9800,8,Manuel,
+MAN-MOB-004,Ağır Hizmet Çelik Depo Raf Sistemi (5 Kat),Mobilya ve Dekorasyon,RafPro,8200,5400,10,Manuel,
+MAN-MOB-005,Ergonomik Yönetici Çalışma Koltuğu,Mobilya ve Dekorasyon,OfisLine,5400,3450,14,Manuel,
+MAN-BIL-006,Kurumsal İş İstasyonu Dizüstü 32GB,Dizüstü Bilgisayarlar,ProBook,42500,31200,6,Manuel,
+MAN-BIL-007,27 inç 4K IPS Analitik Monitör,Elektronik,ViewPro,11900,8100,10,Manuel,
+MAN-AKS-008,USB-C Çoklayıcı ve Gigabit Ethernet Hub,Mobil Aksesuarlar,ConnectX,1290,720,25,Manuel,
+MAN-AKS-009,Kablosuz Mekanik Klavye ve Fare Seti,Mobil Aksesuarlar,KeyMaster,2650,1650,20,Manuel,
+MAN-MUT-010,Paslanmaz Çelik Akıllı Termos 1.2L,Mutfak Gereçleri,ThermoTR,1150,640,30,Manuel,
+MAN-SPO-011,Su Geçirmez Trekking Sırt Çantası 45L,Spor ve Outdoor,AlpinTR,3100,1950,15,Manuel,
+MAN-GID-012,Ofis Premium Çekirdek Kahve 1Kg (Özel Seri),Gıda ve Market,RoastCraft,890,510,35,Manuel,

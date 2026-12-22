@@ -1,0 +1,16 @@
+# Bagimliliklar ve derleme ciktilari
+node_modules/
+dist/
+build/
+
+# Ortam degiskenleri (sifreler ve gizli anahtarlar GitHub'a yuklenmez)
+.env
+*.local.env
+
+# Log ve gecici dosyalar
+*.log
+.DS_Store
+Thumbs.db
+
+# Ikiye bolunmus teslimat paketleri (GitHub'a gonderilmez)
+TESLIM_BOLUNMUS/

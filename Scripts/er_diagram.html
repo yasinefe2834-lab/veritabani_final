@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <title>StokZekaDB — ER Diyagramı</title>
+  <style>
+    @page { size: A3 landscape; margin: 10mm; }
+    body { font-family: 'Segoe UI', Inter, Arial, sans-serif; margin: 0; padding: 8px; background: #fff; color: #0f172a; }
+    .hdr { display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #1d4ed8; padding-bottom: 8px; margin-bottom: 10px; }
+    .hdr h1 { font-size: 20px; margin: 0; color: #0f172a; }
+    .hdr p { font-size: 12px; margin: 2px 0 0; color: #475569; }
+    .legend { display: flex; gap: 14px; font-size: 11.5px; align-items: center; }
+    .dot { display: inline-block; width: 11px; height: 11px; border-radius: 3px; margin-right: 4px; vertical-align: middle; }
+  </style>
+</head>
+<body>
+  <div class="hdr">
+    <div>
+      <h1>STOKZEKA VERİTABANI — VARLIK-İLİŞKİ (ER) DİYAGRAMI (3NF)</h1>
+      <p>VTYS: Microsoft SQL Server (StokZekaDB) | 14 İlişkili Tablo | 1:1, 1:N ve M:N Kardinaliteler | 4 View</p>
+    </div>
+    <div class="legend">
+      <span><i class="dot" style="background:#1d4ed8"></i>Katalog &amp; Tedarik</span>
+      <span><i class="dot" style="background:#059669"></i>Depo &amp; Stok</span>
+      <span><i class="dot" style="background:#0284c7"></i>Müşteri &amp; Sipariş</span>
+      <span><i class="dot" style="background:#d97706"></i>Bire Bir (1:1)</span>
+      <span><i class="dot" style="background:#7c3aed"></i>Çoka Çok (M:N Ara)</span>
+      <span><i class="dot" style="background:#334155"></i>Güvenlik &amp; ETL Log</span>
+    </div>
+  </div>
+  <svg viewBox="0 0 1240 1030" width="100%" style="max-height: 232mm; display: block;">
+    <line x1="260" y1="135" x2="320" y2="135" stroke="#1d4ed8" stroke-width="2"  /><circle cx="260" cy="135" r="3.5" fill="#1d4ed8" /><circle cx="320" cy="135" r="3.5" fill="#1d4ed8" /><rect x="266" y="125" width="43" height="18" rx="4" fill="#ffffff" stroke="#1d4ed8" stroke-width="1" /><text x="272" y="138" font-size="10.5" font-weight="700" fill="#1d4ed8">1 : N</text><line x1="585" y1="135" x2="650" y2="135" stroke="#7c3aed" stroke-width="2"  /><circle cx="585" cy="135" r="3.5" fill="#7c3aed" /><circle cx="650" cy="135" r="3.5" fill="#7c3aed" /><rect x="593.5" y="125" width="43" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1" /><text x="599.5" y="138" font-size="10.5" font-weight="700" fill="#7c3aed">1 : N</text><line x1="960" y1="135" x2="895" y2="135" stroke="#7c3aed" stroke-width="2"  /><circle cx="960" cy="135" r="3.5" fill="#7c3aed" /><circle cx="895" cy="135" r="3.5" fill="#7c3aed" /><rect x="903.5" y="125" width="43" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1" /><text x="909.5" y="138" font-size="10.5" font-weight="700" fill="#7c3aed">1 : N</text><line x1="320" y1="435" x2="265" y2="435" stroke="#7c3aed" stroke-width="2"  /><circle cx="320" cy="435" r="3.5" fill="#7c3aed" /><circle cx="265" cy="435" r="3.5" fill="#7c3aed" /><rect x="268.5" y="425" width="43" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1" /><text x="274.5" y="438" font-size="10.5" font-weight="700" fill="#7c3aed">1 : N</text><line x1="360" y1="280" x2="150" y2="365" stroke="#7c3aed" stroke-width="2"  /><circle cx="360" cy="280" r="3.5" fill="#7c3aed" /><circle cx="150" cy="365" r="3.5" fill="#7c3aed" /><rect x="231" y="312.5" width="43" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1" /><text x="237" y="325.5" font-size="10.5" font-weight="700" fill="#7c3aed">1 : N</text><line x1="570" y1="435" x2="640" y2="435" stroke="#059669" stroke-width="2"  /><circle cx="570" cy="435" r="3.5" fill="#059669" /><circle cx="640" cy="435" r="3.5" fill="#059669" /><rect x="581" y="425" width="43" height="18" rx="4" fill="#ffffff" stroke="#059669" stroke-width="1" /><text x="587" y="438" font-size="10.5" font-weight="700" fill="#059669">1 : N</text><line x1="540" y1="280" x2="690" y2="355" stroke="#059669" stroke-width="2"  /><circle cx="540" cy="280" r="3.5" fill="#059669" /><circle cx="690" cy="355" r="3.5" fill="#059669" /><rect x="591" y="307.5" width="43" height="18" rx="4" fill="#ffffff" stroke="#059669" stroke-width="1" /><text x="597" y="320.5" font-size="10.5" font-weight="700" fill="#059669">1 : N</text><line x1="960" y1="435" x2="895" y2="435" stroke="#334155" stroke-width="2"  /><circle cx="960" cy="435" r="3.5" fill="#334155" /><circle cx="895" cy="435" r="3.5" fill="#334155" /><rect x="903.5" y="425" width="43" height="18" rx="4" fill="#ffffff" stroke="#334155" stroke-width="1" /><text x="909.5" y="438" font-size="10.5" font-weight="700" fill="#334155">1 : N</text><line x1="325" y1="725" x2="270" y2="725" stroke="#d97706" stroke-width="2"  /><circle cx="325" cy="725" r="3.5" fill="#d97706" /><circle cx="270" cy="725" r="3.5" fill="#d97706" /><rect x="273.5" y="715" width="43" height="18" rx="4" fill="#ffffff" stroke="#d97706" stroke-width="1" /><text x="279.5" y="728" font-size="10.5" font-weight="700" fill="#d97706">1 : 1</text><line x1="570" y1="725" x2="635" y2="725" stroke="#0284c7" stroke-width="2"  /><circle cx="570" cy="725" r="3.5" fill="#0284c7" /><circle cx="635" cy="725" r="3.5" fill="#0284c7" /><rect x="578.5" y="715" width="43" height="18" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1" /><text x="584.5" y="728" font-size="10.5" font-weight="700" fill="#0284c7">1 : N</text><line x1="510" y1="535" x2="675" y2="640" stroke="#0284c7" stroke-width="2"  /><circle cx="510" cy="535" r="3.5" fill="#0284c7" /><circle cx="675" cy="640" r="3.5" fill="#0284c7" /><rect x="568.5" y="577.5" width="43" height="18" rx="4" fill="#ffffff" stroke="#0284c7" stroke-width="1" /><text x="574.5" y="590.5" font-size="10.5" font-weight="700" fill="#0284c7">1 : N</text><line x1="890" y1="725" x2="960" y2="725" stroke="#d97706" stroke-width="2"  /><circle cx="890" cy="725" r="3.5" fill="#d97706" /><circle cx="960" cy="725" r="3.5" fill="#d97706" /><rect x="901" y="715" width="43" height="18" rx="4" fill="#ffffff" stroke="#d97706" stroke-width="1" /><text x="907" y="728" font-size="10.5" font-weight="700" fill="#d97706">1 : 1</text><line x1="690" y1="830" x2="560" y2="895" stroke="#7c3aed" stroke-width="2"  /><circle cx="690" cy="830" r="3.5" fill="#7c3aed" /><circle cx="560" cy="895" r="3.5" fill="#7c3aed" /><rect x="601" y="852.5" width="43" height="18" rx="4" fill="#ffffff" stroke="#7c3aed" stroke-width="1" /><text x="607" y="865.5" font-size="10.5" font-weight="700" fill="#7c3aed">1 : N</text><line x1="390" y1="280" x2="390" y2="895" stroke="#94a3b8" stroke-width="2" stroke-dasharray="5,4" /><circle cx="390" cy="280" r="3.5" fill="#94a3b8" /><circle cx="390" cy="895" r="3.5" fill="#94a3b8" /><rect x="366" y="577.5" width="129.8" height="18" rx="4" fill="#ffffff" stroke="#94a3b8" stroke-width="1" /><text x="372" y="590.5" font-size="10.5" font-weight="700" fill="#94a3b8">1 : N (Urun->Detay)</text>
+      <g transform="translate(30, 70)">
+        <rect width="230" height="137" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8" />
+        <rect width="230" height="28" rx="7" fill="#1d4ed8" />
+        <rect y="20" width="230" height="8" fill="#1d4ed8" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">Kategoriler</text>
+        
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK KategoriId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ KategoriAdi (NVARCHAR)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">Aciklama (NVARCHAR)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">FK UstKategoriId (INT, NULL)</text><text x="10" y="122" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">Aktif (BIT)</text>
+      </g>
+    
+      <g transform="translate(320, 50)">
+        <rect width="265" height="232" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8" />
+        <rect width="265" height="28" rx="7" fill="#1d4ed8" />
+        <rect y="20" width="265" height="8" fill="#1d4ed8" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">Urunler</text>
+        
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK UrunId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ SKU (NVARCHAR)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UrunAdi (NVARCHAR)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">FK KategoriId (INT)</text><text x="10" y="122" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">Marka (NVARCHAR)</text><text x="10" y="141" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK BirimFiyat (&gt;0)</text><text x="10" y="160" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK MaliyetFiyat (&gt;0)</text><text x="10" y="179" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK KritikStokSeviyesi (&gt;=0)</text><text x="10" y="198" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ* VeriKaynagi / DisKaynakId</text><text x="10" y="217" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">GuncellenmeTarihi (DATETIME2)</text>
+      </g>
+    
+      <g transform="translate(650, 70)">
+        <rect width="245" height="137" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8" />
+        <rect width="245" height="28" rx="7" fill="#7c3aed" />
+        <rect y="20" width="245" height="8" fill="#7c3aed" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">UrunTedarikcileri</text>
+        <rect x="203" y="5" width="34" height="17" rx="4" fill="#ffffff" fill-opacity="0.22" /><text x="210" y="17" font-size="10.5" font-weight="700" fill="#ffffff">M:N</text>
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK,FK UrunId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK,FK TedarikciId (INT)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK TedarikFiyati (&gt;0)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK TeslimSuresiGun (1..120)</text><text x="10" y="122" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">BirincilMi (BIT)</text>
+      </g>
+    
+      <g transform="translate(960, 60)">
+        <rect width="245" height="175" rx="8" fill="#ffffff" stroke="#1d4ed8" stroke-width="1.8" />
+        <rect width="245" height="28" rx="7" fill="#1d4ed8" />
+        <rect y="20" width="245" height="8" fill="#1d4ed8" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">Tedarikciler</text>
+        
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK TedarikciId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ FirmaAdi (NVARCHAR)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">YetkiliAdi (NVARCHAR)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ Eposta (NVARCHAR)</text><text x="10" y="122" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">Telefon / Ulke / Sehir / Bolge</text><text x="10" y="141" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK GuvenPuani (1.00..5.00)</text><text x="10" y="160" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">Aktif (BIT)</text>
+      </g>
+    
+      <g transform="translate(30, 365)">
+        <rect width="235" height="137" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8" />
+        <rect width="235" height="28" rx="7" fill="#7c3aed" />
+        <rect y="20" width="235" height="8" fill="#7c3aed" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">DepoStoklari</text>
+        <rect x="193" y="5" width="34" height="17" rx="4" fill="#ffffff" fill-opacity="0.22" /><text x="200" y="17" font-size="10.5" font-weight="700" fill="#ffffff">M:N</text>
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK,FK DepoId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK,FK UrunId (INT)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK MevcutMiktar (&gt;=0)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK RezerveMiktar (&gt;=0)</text><text x="10" y="122" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">SonGuncelleme (DATETIME2)</text>
+      </g>
+    
+      <g transform="translate(320, 365)">
+        <rect width="250" height="175" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.8" />
+        <rect width="250" height="28" rx="7" fill="#059669" />
+        <rect y="20" width="250" height="8" fill="#059669" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">Depolar</text>
+        
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK DepoId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ DepoKodu (NVARCHAR)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">DepoAdi (NVARCHAR)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">Sehir (NVARCHAR)</text><text x="10" y="122" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK Bolge (7 Bolge)</text><text x="10" y="141" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK Kapasite (&gt;0)</text><text x="10" y="160" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">Aktif (BIT)</text>
+      </g>
+    
+      <g transform="translate(640, 355)">
+        <rect width="255" height="194" rx="8" fill="#ffffff" stroke="#059669" stroke-width="1.8" />
+        <rect width="255" height="28" rx="7" fill="#059669" />
+        <rect y="20" width="255" height="8" fill="#059669" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">StokHareketleri</text>
+        
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK HareketId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">FK DepoId (INT)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">FK UrunId (INT)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK HareketTuru (4 Tur)</text><text x="10" y="122" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK Miktar (&gt;0)</text><text x="10" y="141" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">HareketTarihi (DATETIME2)</text><text x="10" y="160" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">Aciklama (NVARCHAR)</text><text x="10" y="179" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">FK KullaniciId (INT, NULL)</text>
+      </g>
+    
+      <g transform="translate(960, 365)">
+        <rect width="245" height="156" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.8" />
+        <rect width="245" height="28" rx="7" fill="#334155" />
+        <rect y="20" width="245" height="8" fill="#334155" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">Kullanicilar</text>
+        
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK KullaniciId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">AdSoyad (NVARCHAR)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ Eposta (NVARCHAR)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">SifreHash (NVARCHAR)</text><text x="10" y="122" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK Rol (Admin | Analist)</text><text x="10" y="141" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">Aktif / OlusturmaTarihi</text>
+      </g>
+    
+      <g transform="translate(30, 650)">
+        <rect width="240" height="156" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.8" />
+        <rect width="240" height="28" rx="7" fill="#d97706" />
+        <rect y="20" width="240" height="8" fill="#d97706" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">MusteriProfilleri</text>
+        <rect x="198" y="5" width="34" height="17" rx="4" fill="#ffffff" fill-opacity="0.22" /><text x="205" y="17" font-size="10.5" font-weight="700" fill="#ffffff">1:1</text>
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK,FK MusteriId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">VergiNo (NVARCHAR, NULL)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK KrediLimiti (&gt;=0)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK SadakatPuani (&gt;=0)</text><text x="10" y="122" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK TercihEdilenKanal</text><text x="10" y="141" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK DogumTarihi (&lt;Bugun)</text>
+      </g>
+    
+      <g transform="translate(325, 645)">
+        <rect width="245" height="175" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.8" />
+        <rect width="245" height="28" rx="7" fill="#0284c7" />
+        <rect y="20" width="245" height="8" fill="#0284c7" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">Musteriler</text>
+        
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK MusteriId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ MusteriKodu (NVARCHAR)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">AdSoyad (NVARCHAR)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ Eposta (NVARCHAR)</text><text x="10" y="122" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">Telefon / Sehir / Bolge</text><text x="10" y="141" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK Segment (3 Segment)</text><text x="10" y="160" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">KayitTarihi (DATE)</text>
+      </g>
+    
+      <g transform="translate(635, 640)">
+        <rect width="255" height="194" rx="8" fill="#ffffff" stroke="#0284c7" stroke-width="1.8" />
+        <rect width="255" height="28" rx="7" fill="#0284c7" />
+        <rect y="20" width="255" height="8" fill="#0284c7" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">Siparisler</text>
+        
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK SiparisId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ SiparisNo (NVARCHAR)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">FK MusteriId (INT)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">FK DepoId (INT)</text><text x="10" y="122" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">SiparisTarihi (DATE)</text><text x="10" y="141" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK TeslimTarihi (&gt;=Siparis)</text><text x="10" y="160" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK Durum (5 Durum)</text><text x="10" y="179" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK ToplamTutar (&gt;=0)</text>
+      </g>
+    
+      <g transform="translate(960, 640)">
+        <rect width="245" height="175" rx="8" fill="#ffffff" stroke="#d97706" stroke-width="1.8" />
+        <rect width="245" height="28" rx="7" fill="#d97706" />
+        <rect y="20" width="245" height="8" fill="#d97706" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">Faturalar</text>
+        <rect x="203" y="5" width="34" height="17" rx="4" fill="#ffffff" fill-opacity="0.22" /><text x="210" y="17" font-size="10.5" font-weight="700" fill="#ffffff">1:1</text>
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK FaturaId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ,FK SiparisId (INT)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ FaturaNo (NVARCHAR)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">FaturaTarihi (DATE)</text><text x="10" y="122" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK OdemeYontemi (4 Tur)</text><text x="10" y="141" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK OdemeDurumu (3 Durum)</text><text x="10" y="160" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK KDVOrani / GenelToplam</text>
+      </g>
+    
+      <g transform="translate(325, 895)">
+        <rect width="320" height="118" rx="8" fill="#ffffff" stroke="#7c3aed" stroke-width="1.8" />
+        <rect width="320" height="28" rx="7" fill="#7c3aed" />
+        <rect y="20" width="320" height="8" fill="#7c3aed" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">SiparisDetaylari</text>
+        <rect x="278" y="5" width="34" height="17" rx="4" fill="#ffffff" fill-opacity="0.22" /><text x="285" y="17" font-size="10.5" font-weight="700" fill="#ffffff">M:N</text>
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK SiparisDetayId (INT)</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">UQ,FK SiparisId (INT)  +  UQ,FK UrunId (INT)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK Adet (&gt;0)  |  CHK BirimFiyat (&gt;0)</text><text x="10" y="103" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK IndirimOrani (0.00..50.00)</text>
+      </g>
+    
+      <g transform="translate(740, 895)">
+        <rect width="465" height="99" rx="8" fill="#ffffff" stroke="#334155" stroke-width="1.8" />
+        <rect width="465" height="28" rx="7" fill="#334155" />
+        <rect y="20" width="465" height="8" fill="#334155" />
+        <text x="10" y="19" font-size="12.5" font-weight="700" fill="#ffffff">VeriAktarimLoglari</text>
+        
+        <text x="10" y="46" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">PK LogId (INT)  |  KaynakAdi  |  KaynakUrl  |  CalismaTarihi</text><text x="10" y="65" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK ToplamOkunan / Eklenen / Guncellenen / AtlananMukerrer / Hatali (&gt;=0)</text><text x="10" y="84" font-size="10.8" font-family="Consolas, monospace" fill="#0f172a">CHK Durum (Basarili | KismiBasarili | Basarisiz)  |  Notlar</text>
+      </g>
+    
+  </svg>
+</body>
+</html>
